@@ -551,7 +551,8 @@
       "thesis_phd_kor": "약지도 학습을 통한 영상의 의미론적 분할 방법 연구",
       "major_ms": "Mechanical Engineering",
       "nextPosition": "DGIST",
-      "graduationDate": "2025-02"
+      "graduationDate": "2025-02",
+      "personalpage": "https://mip-dgist.github.io/"
     },
     {
       "name": "Daehee Park",
@@ -564,7 +565,7 @@
       "thesis_phd_kor": "다양한 도시 환경에서 안정적인 자율주행 시스템을 위한 데이터 기반 경로 예측",
       "nextPosition": "DGIST",
       "graduationDate": "2025-02",
-      "personalpage": "https://sites.google.com/view/dhpark/"
+      "personalpage": "https://isldgist.github.io/"
     },
     {
       "name": "Hyeokjun Kweon",
@@ -577,7 +578,7 @@
       "thesis_phd_kor": "사영을 통해 2D 이미지 도메인의 지식을 활용하는 3D 점구름 의미론적 분할의 약지도 학습",
       "nextPosition": "Chung-Ang University",
       "graduationDate": "2025-02",
-      "personalpage": "https://sangrockeg.github.io/"
+      "personalpage": "https://fovlab.cau.ac.kr/"
     },
     {
       "name": "Inkyu Shin",
