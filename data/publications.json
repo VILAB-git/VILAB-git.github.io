@@ -224,7 +224,8 @@
       "arxiv_url": "https://arxiv.org/abs/2607.21371",
       "code_url": "https://github.com/yoon307/DINOde",
       "proceedings_url": "https://link.springer.com/chapter/10.1007/978-3-032-37252-9_15",
-      "poster_url": "https://eccv.ecva.net/virtual/2026/poster/3756"
+      "poster_url": "https://eccv.ecva.net/virtual/2026/poster/3756",
+      "project_url": "https://dinode-eccv26.github.io/"
     },
     {
       "title": "Rank-Aware Hyperbolic Alignment for Vision-Language Dataset Distillation",
@@ -348,7 +349,8 @@
       "arxiv_url": "https://arxiv.org/abs/2604.10950",
       "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Kim_Bootstrapping_Video_Semantic_Segmentation_Model_via_Distillation-assisted_Test-Time_Adaptation_CVPR_2026_paper.pdf",
       "supp_url": "https://openaccess.thecvf.com/content/CVPR2026/supplemental/Kim_Bootstrapping_Video_Semantic_CVPR_2026_supplemental.pdf",
-      "code_url": "https://github.com/jihun1998/DiTTA"
+      "code_url": "https://github.com/jihun1998/DiTTA",
+      "project_url": "https://ditta-cvpr26.github.io/"
     },
     {
       "title": "DSERT-RoLL: Robust Multi-Modal Perception for Diverse Driving Conditions with Stereo Event-RGB-Thermal Cameras, 4D Radar, and Dual-LiDAR",
@@ -554,7 +556,8 @@
       "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Kim_DC-TTA_Divide-and-Conquer_Framework_for_Test-Time_Adaptation_of_Interactive_Segmentation_ICCV_2025_paper.pdf",
       "supp_url": "https://openaccess.thecvf.com/content/ICCV2025/supplemental/Kim_DC-TTA_Divide-and-Conquer_Framework_ICCV_2025_supplemental.zip",
       "arxiv_url": "https://arxiv.org/abs/2506.23104",
-      "code_url": "https://github.com/jihun1998/DCTTA"
+      "code_url": "https://github.com/jihun1998/DCTTA",
+      "project_url": "https://dctta-iccv25.github.io/"
     },
     {
       "title": "Interaction-Merged Motion Planning: Effectively Leveraging Diverse Motion Datasets for Robust Planning",
@@ -892,7 +895,8 @@
       "pdf_url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04729.pdf",
       "supp_url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04729-supp.pdf",
       "code_url": "https://github.com/kwonhoyong3/PCSS-WSSS",
-      "proceedings_url": "https://link.springer.com/chapter/10.1007/978-3-031-73411-3_17"
+      "proceedings_url": "https://link.springer.com/chapter/10.1007/978-3-031-73411-3_17",
+      "project_url": "https://pcss-eccv24.github.io/"
     },
     {
       "title": "Temporal Event Stereo via Joint Learning with Stereoscopic Flow",
@@ -932,7 +936,8 @@
       "pdf_url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/06482.pdf",
       "supp_url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/06482-supp.pdf",
       "code_url": "https://github.com/yoon307/DiG",
-      "proceedings_url": "https://link.springer.com/chapter/10.1007/978-3-031-73195-2_23"
+      "proceedings_url": "https://link.springer.com/chapter/10.1007/978-3-031-73195-2_23",
+      "project_url": "https://dig-eccv24.github.io/"
     },
     {
       "title": "On-the-fly Category Discovery for LiDAR Semantic Segmentation",
@@ -1074,7 +1079,8 @@
       "keywords": ["Transformers", "Weakly Supervised Semantic Segmentation"],
       "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yoon_Class_Tokens_Infusion_for_Weakly_Supervised_Semantic_Segmentation_CVPR_2024_paper.pdf",
       "supp_url": "https://openaccess.thecvf.com/content/CVPR2024/supplemental/Yoon_Class_Tokens_Infusion_CVPR_2024_supplemental.pdf",
-      "code_url": "https://github.com/yoon307/CTI"
+      "code_url": "https://github.com/yoon307/CTI",
+      "project_url": "https://cti-cvpr24.github.io/"
     },
     {
       "title": "Multi-agent Long-term 3D Human Pose Forecasting via Interaction-aware Trajectory Conditioning",
