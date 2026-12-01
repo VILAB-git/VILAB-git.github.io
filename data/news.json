@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2027-aaai",
+      "type": "publication",
+      "date": "2026-12-01",
+      "title": "Papers accepted to AAAI 2027",
+      "summary": "4 papers from VILAB have been accepted to AAAI 2027.",
+      "venue": "AAAI 2027",
+      "pub_venue": "AAAI",
+      "pub_year": 2027
+    },
+    {
       "id": "2026-ral-heat",
       "type": "publication",
       "date": "2026-09-25",

@@ -14,6 +14,42 @@
 
   "publications": [
     {
+      "title": "Scaling Event-Based Deblurring Supervision via Event-Guided Reblurring",
+      "authors": ["Yuhwan Jeong*", "Hoonhee Cho*", "Kuk-Jin Yoon"],
+      "venue": "AAAI",
+      "year": 2027,
+      "type": "conference",
+      "status": "accepted",
+      "keywords": ["Event Cameras", "Motion Deblurring"]
+    },
+    {
+      "title": "LiRA-Merge: Online Model Merging for Test-Time Modality Rebalancing in LiDAR-RADAR 3D Detection",
+      "authors": ["Wooseong Jeong*", "Yujeong Chae*", "Kuk-Jin Yoon"],
+      "venue": "AAAI",
+      "year": 2027,
+      "type": "conference",
+      "status": "accepted",
+      "keywords": ["Model Merging", "Autonomous Driving"]
+    },
+    {
+      "title": "VM-VLA: Viewpoint-Robust Monocular Vision-Language-Action Model via Multi-View Representation Learning",
+      "authors": ["Hoonhee Cho*", "Jae-Young Kang*", "Youngho Kim*", "Taeyeop Lee", "Minjun Kang", "Kuk-Jin Yoon"],
+      "venue": "AAAI",
+      "year": 2027,
+      "type": "conference",
+      "status": "accepted",
+      "keywords": ["Vision-Language-Action", "Robot Manipulation"]
+    },
+    {
+      "title": "PointDPS: Diffusion Posterior Sampling for Point Cloud Inverse Problems",
+      "authors": ["Changgyoon Oh*", "Seonkyu Song*", "Yuhwan Jeong*", "Minseok Kim", "Kuk-Jin Yoon"],
+      "venue": "AAAI",
+      "year": 2027,
+      "type": "conference",
+      "status": "accepted",
+      "keywords": ["Generative Models", "Point Cloud", "Inverse Problems"]
+    },
+    {
       "title": "HEAT: Heterogeneous End-to-End Autonomous Driving via Trajectory-Guided World Models",
       "authors": ["Hoonhee Cho*", "Giwon Lee*", "Jae-Young Kang*", "Hyemin Yang*", "Heejun Park*", "Kuk-Jin Yoon"],
       "venue": "IEEE Robotics and Automation Letters (RA-L)",

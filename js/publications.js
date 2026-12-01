@@ -42,7 +42,8 @@ document.addEventListener('DOMContentLoaded', async function () {
   }
 
   function getYearGroup(year) {
-    if (year >= 2026) return '2026';
+    if (year >= 2027) return '2027';
+    if (year === 2026) return '2026';
     if (year === 2025) return '2025';
     if (year === 2024) return '2024';
     if (year === 2023) return '2023';
@@ -126,6 +127,7 @@ document.addEventListener('DOMContentLoaded', async function () {
       <div class="filter-group">
         <label>Filter by Year:</label>
         <button class="filter-btn active" data-filter="year" data-value="all">All Years</button>
+        <button class="filter-btn" data-filter="year" data-value="2027">2027</button>
         <button class="filter-btn" data-filter="year" data-value="2026">2026</button>
         <button class="filter-btn" data-filter="year" data-value="2025">2025</button>
         <button class="filter-btn" data-filter="year" data-value="2024">2024</button>
