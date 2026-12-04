@@ -1,6 +1,25 @@
 {
   "news": [
     {
+      "id": "2026-december-me-academic-research-award",
+      "type": "award",
+      "date": "2026-12-04",
+      "title": "Received the 2026 KAIST Mechanical Engineering Academic and Research Achievement Awards",
+      "summary": "Jae-Young Kang and Youngho Kim received the 2026 Mechanical Engineering Academic and Research Achievement Awards from the KAIST Department of Mechanical Engineering.",
+      "description": "VILab students <strong>Jae-Young Kang</strong> and <strong>Youngho Kim</strong> (Prof. Kuk-Jin Yoon) received the <strong>2026 Mechanical Engineering Academic and Research Achievement Awards</strong> from the Department of Mechanical Engineering at KAIST.<br><br>The award ceremony was held on December 4, 2026, at the Main Conference Hall of the Mechanical Engineering Building (N7).<br><br>Congratulations to both of them on this recognition of their research achievements!",
+      "images": [
+        {
+          "src": "../../assets/images/news/26_me_academic_research_award/26_me_award_1.jpg",
+          "alt": "Jae-Young Kang at the 2026 KAIST Mechanical Engineering Academic and Research Achievement Awards ceremony"
+        },
+        {
+          "src": "../../assets/images/news/26_me_academic_research_award/26_me_award_2.jpg",
+          "alt": "Youngho Kim at the 2026 KAIST Mechanical Engineering Academic and Research Achievement Awards ceremony"
+        }
+      ],
+      "links": []
+    },
+    {
       "id": "2027-aaai",
       "type": "publication",
       "date": "2026-12-01",
