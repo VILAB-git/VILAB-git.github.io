@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "2027-iclr",
+      "type": "publication",
+      "date": "2026-12-21",
+      "title": "Papers accepted to ICLR 2027",
+      "summary": "2 papers from VILAB have been accepted to ICLR 2027.",
+      "venue": "ICLR 2027",
+      "pub_venue": "ICLR",
+      "pub_year": 2027
+    },
+    {
       "id": "2026-december-me-academic-research-award",
       "type": "award",
       "date": "2026-12-04",
