@@ -14,6 +14,24 @@
 
   "publications": [
     {
+      "title": "LiDAR Scene Synthesis with Triplane Diffusion Models via LiDAR Simulation-based Coarse-to-Fine Point Sampling",
+      "authors": ["Changgyoon Oh*", "Hyeonseong Kim*", "Daehyun We*", "Kuk-Jin Yoon"],
+      "venue": "ICLR",
+      "year": 2027,
+      "type": "conference",
+      "status": "accepted",
+      "keywords": ["LiDAR Diffusion Models", "Triplane", "Coarse-to-fine Sampling"]
+    },
+    {
+      "title": "Let the Scene Decide: Retrieval-Augmented 3D Reasoning Segmentation",
+      "authors": ["Jihun Kim", "Hyun-Kurl Jang", "Yuhwan Jeong", "Hoyong Kwon", "Kuk-Jin Yoon"],
+      "venue": "ICLR",
+      "year": 2027,
+      "type": "conference",
+      "status": "accepted",
+      "keywords": ["3D Reasoning Segmentation", "Retrieval-Augmented Segmentation"]
+    },
+    {
       "title": "Scaling Event-Based Deblurring Supervision via Event-Guided Reblurring",
       "authors": ["Yuhwan Jeong*", "Hoonhee Cho*", "Kuk-Jin Yoon"],
       "venue": "AAAI",
