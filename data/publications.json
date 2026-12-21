@@ -50,6 +50,15 @@
       "keywords": ["Generative Models", "Point Cloud", "Inverse Problems"]
     },
     {
+      "title": "Object Saliency-Aware Generative Attacks via DINO Guidance for Enhanced Adversarial Transferability",
+      "authors": ["Hunmin Yang", "Jongoh Jeong", "Kuk-Jin Yoon"],
+      "venue": "Image and Vision Computing",
+      "year": 2026,
+      "type": "journal",
+      "status": "accepted",
+      "keywords": ["Adversarial Attack", "Generative Models"]
+    },
+    {
       "title": "HEAT: Heterogeneous End-to-End Autonomous Driving via Trajectory-Guided World Models",
       "authors": ["Hoonhee Cho*", "Giwon Lee*", "Jae-Young Kang*", "Hyemin Yang*", "Heejun Park*", "Kuk-Jin Yoon"],
       "venue": "IEEE Robotics and Automation Letters (RA-L)",
