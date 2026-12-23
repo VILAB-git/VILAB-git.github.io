@@ -71,6 +71,11 @@
   ],
   "advisory": [
     {
+        "role": "Outside Director",
+        "org": "Chips&Media",
+        "period": "Mar. 2026 - Present"
+    },
+    {
         "role": "External Advisory Committee",
         "org": "Samsung Electronics",
         "period": "Mar. 2022 - Dec. 2022"
@@ -196,6 +201,12 @@
     ],
 
   "service_professional_public": [
+    { "name": "<strong>Member</strong>, Management Innovation Advisory Committee, National Health Insurance Service", "period": "Oct. 2026 - Present"},
+
+    { "name": "<strong>Member</strong>, Global AI Hub Promotion Committee, Ministry of Science and ICT", "period": "Sep. 2026 - Present"},
+
+    { "name": "<strong>Board Member</strong>, Agency for Defense Development (ADD)", "period": "Jul. 2026 - Present"},
+
     { "name": "<strong>Member</strong>, Special Committee for a Talent-Power Nation, Presidential Council on National Education Commission", "period": "Nov. 2025 - May 2026"},
 
     { "name": "<strong>Member</strong>, Presidential Council on National Artificial Intelligence Strategy", "period": "Sep. 2025 - Present"},
