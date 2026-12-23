@@ -74,7 +74,7 @@
       "year": 2026,
       "type": "journal",
       "status": "accepted",
-      "keywords": ["Adversarial Attack", "Generative Models"]
+      "keywords": ["Adversarial attack", "Black-box attack", "Adversarial transferability", "Generative attack", "Object saliency"]
     },
     {
       "title": "HEAT: Heterogeneous End-to-End Autonomous Driving via Trajectory-Guided World Models",
