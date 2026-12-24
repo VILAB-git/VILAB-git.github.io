@@ -38,6 +38,7 @@
       "year": 2027,
       "type": "conference",
       "status": "accepted",
+      "presentation": "Oral",
       "keywords": ["Event Cameras", "Motion Deblurring"]
     },
     {
@@ -56,6 +57,7 @@
       "year": 2027,
       "type": "conference",
       "status": "accepted",
+      "presentation": "Oral",
       "keywords": ["Vision-Language-Action", "Robot Manipulation"]
     },
     {
